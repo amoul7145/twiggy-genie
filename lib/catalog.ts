@@ -9,7 +9,7 @@ export type Filters = {
   minRating?: number; minSpice?: number;
 };
 
-async function profile(userId: string) {
+export async function profile(userId: string) {
   const [u] = await db()`select city, diet, allergens from users where id = ${userId}`;
   // Until addresses have coordinates, deliver to the centre of the city's restaurants.
   const [c] = await db()`select avg(lat) as lat, avg(lng) as lng from restaurants where lower(city) = lower(${u.city})`;

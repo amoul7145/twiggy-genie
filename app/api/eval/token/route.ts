@@ -6,7 +6,7 @@ const Profile = z.object({
   diet: z.enum(["veg", "jain", "eggetarian", "nonveg"]),
   allergens: z.array(z.string().trim().toLowerCase().min(1)).max(30),
   city: z.string().trim().min(1),
-  budget: z.number().int().positive(),
+  budget: z.number().int().positive().default(500),
 });
 
 export async function POST(req: Request) {

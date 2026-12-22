@@ -62,8 +62,10 @@ export async function preview(userId: string) {
   const [p] = await db()`insert into previews (user_id, cart_hash, items, total, expires_at)
     values (${userId}, ${c.hash}, ${JSON.stringify(c.items)}::jsonb, ${c.total}, now() + interval '5 minutes')
     returning id, expires_at`;
+  const [u] = await db()`select default_budget from users where id = ${userId}`;
   return {
-    confirmation_id: p.id, expires_at: p.expires_at, items: c.items, total: c.total,
+    budget: u.default_budget as number, over_budget: c.total > u.default_budget,
+    confirmation_id: p.id, expires_at: new Date(p.expires_at).toISOString(), items: c.items, total: c.total,
     needs_extra_confirmation: c.total > EXTRA_CONFIRM_ABOVE,
   };
 }

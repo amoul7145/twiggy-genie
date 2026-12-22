@@ -15,5 +15,5 @@
 - [x] Users, tokens, eval token endpoint
 - [ ] Dataset, commerce API, MCP server, Genie, evals
 
-## AI usage log
-- 22 Dec: Claude suggested the design ideas and wrote the initial setup code.
+## Usage log
+- 22 Dec: Amul suggested the design ideas and wrote the initial setup code.

@@ -4,6 +4,8 @@ import { useRef, useState } from "react";
 export default function Home() {
   const [token, setToken] = useState("");
   const [profile, setProfile] = useState({ diet: "veg", allergens: "", city: "Bengaluru", budget: 500 });
+  const [account, setAccount] = useState({ email: "", password: "", address: "" });
+  const [signup, setSignup] = useState(true);
   const [log, setLog] = useState<{ who: string; text: string }[]>([]);
   const [cart, setCart] = useState<{ items: any[]; total: number }>({ items: [], total: 0 });
   const [input, setInput] = useState("");
@@ -13,13 +15,13 @@ export default function Home() {
   const box = { padding: 8, margin: 4, font: "inherit" };
 
   async function start() {
-    const res = await fetch("/api/eval/token", {
-      method: "POST",
-      body: JSON.stringify({ ...profile, allergens: profile.allergens.split(",").map((a) => a.trim()).filter(Boolean) }),
-    });
-    const data = await res.json();
+    const body = signup
+      ? { ...account, ...profile, allergens: profile.allergens.split(",").map((a) => a.trim()).filter(Boolean) }
+      : account;
+    const res = await fetch(`/api/auth/${signup ? "signup" : "login"}`, { method: "POST", body: JSON.stringify(body) });
+    const data = await res.json().catch(() => ({}));
     if (data.token) setToken(data.token);
-    else alert("Please check your details");
+    else alert(data.error ?? "Something went wrong");
   }
 
   async function send() {
@@ -55,6 +57,14 @@ export default function Home() {
     return (
       <main style={{ fontFamily: "system-ui", maxWidth: 420, margin: "40px auto", display: "grid" }}>
         <h1>Twiggy Genie</h1>
+        <input style={box} type="email" placeholder="Email" value={account.email}
+          onChange={(e) => setAccount({ ...account, email: e.target.value })} />
+        <input style={box} type="password" placeholder="Password (8+ characters)" value={account.password}
+          onChange={(e) => setAccount({ ...account, password: e.target.value })} />
+        {signup && (
+          <div style={{ display: "grid" }}>
+            <input style={box} placeholder="Delivery address" value={account.address}
+              onChange={(e) => setAccount({ ...account, address: e.target.value })} />
         <select style={box} value={profile.diet} onChange={(e) => setProfile({ ...profile, diet: e.target.value })}>
           {["veg", "jain", "eggetarian", "nonveg"].map((d) => <option key={d}>{d}</option>)}
         </select>
@@ -65,7 +75,12 @@ export default function Home() {
           onChange={(e) => setProfile({ ...profile, allergens: e.target.value })} />
         <input style={box} type="number" aria-label="Budget in rupees" value={profile.budget}
           onChange={(e) => setProfile({ ...profile, budget: Number(e.target.value) })} />
-        <button style={box} onClick={start}>Start chatting</button>
+          </div>
+        )}
+        <button style={box} onClick={start}>{signup ? "Sign up" : "Log in"}</button>
+        <button style={box} onClick={() => setSignup(!signup)}>
+          {signup ? "I already have an account" : "Create a new account"}
+        </button>
       </main>
     );
 
@@ -74,7 +89,7 @@ export default function Home() {
       <section style={{ flex: "2 1 320px" }}>
         {log.map((m, i) => (
           <p key={i} style={{ whiteSpace: "pre-wrap", overflowWrap: "anywhere", opacity: m.who === "Tool" ? 0.6 : 1 }}>
-            <b>{m.who}:</b> {m.text}
+            <b>{m.who}:</b> {m.text.replaceAll("**", "")}
           </p>
         ))}
         {busy && <p>Thinking…</p>}

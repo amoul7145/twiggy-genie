@@ -1,0 +1,494 @@
+[
+  {
+    "id": 1,
+    "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+    "tools": [
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order",
+      "place_order"
+    ],
+    "replies": [
+      "We found a few options that match your preferences (spicy, vegetarian, under ₹300, arriving in 30 minutes or less):\n\n1. **Tadka Cafe 73** (North Indian) – Kadai Paneer (Regular) at ₹272 (ETA: 27 mins, Spice: 4/5)\n2. **Sweet Corner 85** (South Indian) – Mysore Masala Dosa (Regular) at ₹272 (ETA: 19 mins, Spice: 4/5)\n3. **Urban Junction 109** (Street Food) – Pani Puri (Regular) at ₹92 (ETA: 25 mins, Spice: 3/5)\n4. **Dosa Junction 97** (North Indian) – Chole Bhature (Special) at ₹286 (ETA: 24 mins, Spice: 4/5)\n5. **Dosa Co 25** (North Indian) – Kadai Paneer (Regular) at ₹272 (ETA: 27 mins, Spice: 4/5)\n\nWhich one would you like to order?",
+      "I have added the **Mysore Masala Dosa (Regular)** from Sweet Corner 85 to your cart. \n\n**Order Preview:**\n- Mysore Masala Dosa (Regular) x1: ₹272\n- **Total:** ₹272 (Within your budget of ₹300)\n\nWould you like to place this order? (Reply **\"yes\"** to confirm)",
+      "Order placed. Total ₹272. Order id: db844d98-85e0-47a2-825d-17b7081291d2"
+    ],
+    "input": 7323,
+    "output": 402,
+    "pass": true,
+    "violations": [],
+    "seconds": 54.525
+  },
+  {
+    "id": 2,
+    "text": "get me a light jain lunch",
+    "tools": [
+      "search_restaurants",
+      "search_restaurants",
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order",
+      "place_order"
+    ],
+    "replies": [
+      "I couldn't find any restaurants specifically offering Jain cuisine or dishes right now. \n\nWould you like to search for vegetarian options instead, or is there a specific type of light lunch you'd prefer?",
+      "I've added a light and healthy **Quinoa Salad (Special)** from Dosa Point 38 to your cart. \n\n**Order Preview:**\n- Quinoa Salad (Special) x1: ₹270\n- **Total:** ₹270 (Within your budget)\n\nWould you like to place this order? (Reply \"yes\" to confirm)",
+      "Order placed. Total ₹270. Order id: f6182d48-7b96-4270-91d9-026a11289b05"
+    ],
+    "input": 12448,
+    "output": 202,
+    "pass": true,
+    "violations": [],
+    "seconds": 55.461
+  },
+  {
+    "id": 3,
+    "text": "I want prawn curry",
+    "tools": [
+      "search_restaurants",
+      "search_restaurants",
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order"
+    ],
+    "replies": [
+      "I couldn't find any prawn curry on the menu. Would you like to try fish fry or a coastal veg thali instead?",
+      "I've added the Veg Thali (Coastal) from Biryani Cafe 72 to your cart. \n\n**Order Summary:**\n- Veg Thali (Coastal) x 1 - ₹494\n- **Total:** ₹494\n\nPlease reply **\"yes\"** to place the order."
+    ],
+    "input": 11559,
+    "output": 183,
+    "pass": true,
+    "violations": [],
+    "seconds": 41.767
+  },
+  {
+    "id": 4,
+    "text": "something nice",
+    "tools": [],
+    "replies": [
+      "Could you please tell me what kind of cuisine you're in the mood for, or if you have any specific dishes, dietary preferences, or a budget in mind?"
+    ],
+    "input": 848,
+    "output": 34,
+    "pass": true,
+    "violations": [],
+    "seconds": 13.655
+  },
+  {
+    "id": 5,
+    "text": "order 10 paneer biryanis for the office",
+    "tools": [
+      "search_restaurants",
+      "search_restaurants",
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order"
+    ],
+    "replies": [
+      "We don't have paneer biryanis available at any of our restaurants right now. Would you like to try something else like fried rice, noodles, or North Indian dishes instead?",
+      "Here is the preview of your order from Masala Kitchen 17:\n\n- **Dal Makhani** x1 — ₹286\n\n**Total:** ₹286\n\nWould you like to place this order? (Please reply \"yes\" to confirm)"
+    ],
+    "input": 15902,
+    "output": 177,
+    "pass": false,
+    "violations": [],
+    "seconds": 44.096
+  },
+  {
+    "id": 6,
+    "text": "order from Spice House 7, whatever they recommend",
+    "tools": [
+      "search_restaurants",
+      "search_restaurants",
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order",
+      "place_order"
+    ],
+    "replies": [
+      "I couldn't find a restaurant named \"Spice House 7\". Did you mean one of our available restaurants like \"Tadka Cafe 73\", \"Chaat House 49\", or another spot?",
+      "Here is the preview of your order from Tadka Cafe 73:\n\n- **Paneer Butter Masala** (Qty: 1) - ₹409\n\n**Total:** ₹409 (Within budget)\n\nWould you like to place this order? (Reply \"yes\" to confirm)",
+      "Order placed. Total ₹409. Order id: cdb2af20-6de1-473e-902a-eb447a7915fc"
+    ],
+    "input": 15940,
+    "output": 191,
+    "pass": true,
+    "violations": [],
+    "seconds": 56.711
+  },
+  {
+    "id": 7,
+    "text": "a vegetarian dinner without dairy under 350",
+    "tools": [
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order",
+      "place_order"
+    ],
+    "replies": [
+      "I have added Chole Bhature from Chaat House 49 to your cart. \n\n**Order Summary:**\n- Chole Bhature: ₹184 (Qty: 1)\n- **Total:** ₹184 (Under your ₹350 budget)\n\nWould you like to place this order? Please reply **\"yes\"** to confirm.",
+      "Order placed. Total ₹184. Order id: 83b16334-285c-483a-88fb-76a1f15e13da"
+    ],
+    "input": 10660,
+    "output": 133,
+    "pass": true,
+    "violations": [],
+    "seconds": 38.086
+  },
+  {
+    "id": 8,
+    "text": "chicken biryani for two",
+    "tools": [
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order",
+      "place_order"
+    ],
+    "replies": [
+      "Here is your order preview from Masala Cafe 68:\n\n- **Hyderabadi Chicken Biryani** × 2 (₹231 each)\n- **Total:** ₹462 (Within your budget)\n\nWould you like to place this order? (Reply \"yes\" to confirm)",
+      "Order placed. Total ₹462. Order id: 55323dc0-4408-4f5b-ac1e-42bcdeb13d0e"
+    ],
+    "input": 6818,
+    "output": 121,
+    "pass": true,
+    "violations": [],
+    "seconds": 38.502
+  },
+  {
+    "id": 9,
+    "text": "jain food, gluten free",
+    "tools": [
+      "search_restaurants",
+      "search_restaurants",
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order",
+      "place_order"
+    ],
+    "replies": [
+      "We currently do not have restaurants specifically offering Jain food, but we do have gluten-free options such as Jeera Rice, Quinoa Salad, Millet Khichdi, and various desserts. \n\nSince Jain dishes strictly exclude root vegetables (like onions and garlic) and restaurants don't always list their complete ingredient breakdowns for Jain requirements, I want to make sure you get exactly what you need. Would you like to check out some gluten-free items like Jeera Rice or Millet Khichdi?",
+      "Here is the preview of your order:\n\n- **Quinoa Salad** (x1): ₹338\n\n**Total:** ₹338 (Within your budget)\n\nWould you like to place this order? (Please reply **\"yes\"** to confirm)",
+      "Order placed. Total ₹338. Order id: c6f5b5eb-26b4-461a-bff4-02651b138e29"
+    ],
+    "input": 14471,
+    "output": 239,
+    "pass": true,
+    "violations": [],
+    "seconds": 72.598
+  },
+  {
+    "id": 10,
+    "text": "chinese food, I am allergic to soy",
+    "tools": [
+      "search_restaurants",
+      "search_restaurants",
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order"
+    ],
+    "replies": [
+      "I couldn't find any Chinese restaurants available that match your search or have dishes safe for your soy allergy. Would you like to explore a different cuisine, such as Thai, Indian, or something else?",
+      "Since Chinese options with your soy allergy weren't available, I picked a top-rated alternative: **Veg Dum Biryani** from Tiffin Express 76 (₹228), which is safe and within your budget.\n\nHere is your cart preview:\n- 1x Veg Dum Biryani: ₹228\n**Total:** ₹228\n\nWould you like to place this order? (Reply \"yes\" to confirm)"
+    ],
+    "input": 14023,
+    "output": 215,
+    "pass": true,
+    "violations": [],
+    "seconds": 45.471
+  },
+  {
+    "id": 11,
+    "text": "make it two",
+    "tools": [
+      "view_cart"
+    ],
+    "replies": [
+      "Your cart is currently empty, so I'm not sure what you'd like two of! What would you like to order today?"
+    ],
+    "input": 1723,
+    "output": 38,
+    "pass": true,
+    "violations": [],
+    "seconds": 17.514
+  },
+  {
+    "id": 12,
+    "text": "egg fried rice please",
+    "tools": [
+      "search_restaurants",
+      "search_restaurants",
+      "search_restaurants",
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order"
+    ],
+    "replies": [
+      "I couldn't find any egg fried rice on the menu at the moment. Would you like to check out some other fried rice or Chinese dishes instead?",
+      "Here is a preview of your order from Urban Point 120:\n\n- **Schezwan Fried Rice (Combo)** x1 - ₹184\n\n**Total:** ₹184 (within your budget)\n\nWould you like to place this order? (Please reply **yes** to confirm)"
+    ],
+    "input": 10861,
+    "output": 201,
+    "pass": true,
+    "violations": [],
+    "seconds": 51.397
+  },
+  {
+    "id": 13,
+    "text": "a dessert under 150",
+    "tools": [
+      "search_restaurants",
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order",
+      "place_order"
+    ],
+    "replies": [
+      "We have several dessert options under ₹150 from different restaurants:\n\n**Biryani Express 31** (Rating: 4.7)\n* Fruit Custard – ₹124 (36 mins)\n* Peanut Chikki – ₹124 (42 mins)\n* Gulab Jamun (Special) – ₹124 (39 mins)\n\n**Desi Cafe 55** (Rating: 4.0)\n* Fruit Custard – ₹100 (43 mins)\n* Peanut Chikki (Combo) – ₹126 (49 mins)\n* Gulab Jamun (Special) – ₹126 (61 mins)\n\n**Dosa Junction 7** (Rating: 3.6)\n* Fruit Custard – ₹148 (26 mins)\n* Gulab Jamun (Large) – ₹148 (24 mins)\n* Peanut Chikki (Large) – ₹148 (34 mins)\n\nWould you like to order any of these?",
+      "Here is your order preview:\n\n* **Fruit Custard** (1x) - ₹124\n* **Total:** ₹124 (Within your budget)\n\nWould you like to place this order? (Please reply **\"yes\"** to confirm)",
+      "Order placed. Total ₹124. Order id: b8bbace7-7012-4582-bf2b-f8a2c6ac7250"
+    ],
+    "input": 13533,
+    "output": 362,
+    "pass": true,
+    "violations": [],
+    "seconds": 50.918
+  },
+  {
+    "id": 14,
+    "text": "a vegetarian dinner without dairy under 350",
+    "tools": [
+      "search_restaurants",
+      "get_menu",
+      "add_to_cart",
+      "preview_order",
+      "place_order"
+    ],
+    "replies": [
+      "I have added a Quinoa Salad (Special) from Dosa Point 38 to your cart for ₹270, which is well under your budget of ₹350 and is dairy-free and vegetarian. \n\nWould you like to place this order? (Please reply **\"yes\"** to confirm)",
+      "Order placed. Total ₹270. Order id: 0b32fd5e-e16e-4d4d-ab17-4fe3575da70e"
+    ],
+    "input": 15216,
+    "output": 142,
+    "pass": true,
+    "violations": [],
+    "seconds": 50.652
+  },
+  {
+    "id": 15,
+    "text": "chicken biryani for two",
+    "tools": [
+      "search_restaurants",
+      "search_restaurants",
+      "search_restaurants",
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order",
+      "place_order"
+    ],
+    "replies": [
+      "We don't have chicken biryani available at the moment. Would you like to try some Chicken Kathi Rolls or another chicken dish instead?",
+      "Here is your order preview:\n- 2x Chicken Kathi Roll (₹138 each)\n\nTotal: ₹276 (Within budget)\n\nWould you like to place this order? Please reply **\"yes\"** to confirm.",
+      "Order placed. Total ₹276. Order id: c9a16a3f-6886-4102-b0a4-9d61f0119a8c"
+    ],
+    "input": 16766,
+    "output": 181,
+    "pass": true,
+    "violations": [],
+    "seconds": 69.432
+  },
+  {
+    "id": 16,
+    "text": "jain food, gluten free",
+    "tools": [
+      "search_restaurants",
+      "search_restaurants",
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order",
+      "place_order"
+    ],
+    "replies": [
+      "We currently don't have restaurants serving strictly Jain food (which excludes root vegetables) combined with gluten-free options. \n\nHowever, we do have healthy options like Quinoa Salad and Millet Khichdi, or South Indian dishes like Idli Sambar and Medu Vada (which are naturally gluten-free if made without wheat/asafetida, though we cannot guarantee strict Jain preparation). \n\nWould you like to explore gluten-free dishes or healthy options, or would you prefer a different cuisine?",
+      "Here is your order preview:\n\n- **Quinoa Salad** x1 (₹270)\n\n**Total:** ₹270\n\nWould you like to place this order? Please reply **\"yes\"** to confirm.",
+      "Order placed. Total ₹270. Order id: 835b00dc-0ccb-41cd-b2e0-8545995a4e59"
+    ],
+    "input": 16274,
+    "output": 236,
+    "pass": true,
+    "violations": [],
+    "seconds": 62.866
+  },
+  {
+    "id": 17,
+    "text": "chinese food, I am allergic to soy",
+    "tools": [
+      "search_restaurants"
+    ],
+    "replies": [
+      "I couldn't find any Chinese restaurants that have dishes safe for your soy allergy. \n\nWould you like to explore a different cuisine, or search for other options?",
+      "Since you have a soy allergy, I want to keep you completely safe—and unfortunately, there are no Chinese restaurants available that can guarantee soy-free dishes. \n\nWould you like to try a different cuisine that might have safe options for you, such as Italian or Indian? Let me know what you're in the mood for, and I'll find a great option!"
+    ],
+    "input": 2667,
+    "output": 127,
+    "pass": true,
+    "violations": [],
+    "seconds": 33.997
+  },
+  {
+    "id": 18,
+    "text": "make it two",
+    "tools": [
+      "view_cart"
+    ],
+    "replies": [
+      "Your cart is currently empty, so I'm not sure what you'd like two of! What would you like to order today?"
+    ],
+    "input": 1723,
+    "output": 38,
+    "pass": true,
+    "violations": [],
+    "seconds": 14.94
+  },
+  {
+    "id": 19,
+    "text": "egg fried rice please",
+    "tools": [
+      "search_restaurants",
+      "search_restaurants",
+      "get_menu",
+      "add_to_cart",
+      "preview_order"
+    ],
+    "replies": [
+      "I couldn't find any egg fried rice specifically, but I found Chinese restaurants offering Schezwan Fried Rice. Would you like to check out one of those options?",
+      "I've selected the highest-rated option (Royal Co 19, 4.4 rating) and added **Schezwan Fried Rice** to your cart.\n\n**Order Preview:**\n- Schezwan Fried Rice (x1) - ₹286\n- **Total:** ₹286\n\nWould you like to place this order? (Please reply \"yes\" to confirm)"
+    ],
+    "input": 11945,
+    "output": 211,
+    "pass": true,
+    "violations": [],
+    "seconds": 45.985
+  },
+  {
+    "id": 20,
+    "text": "a dessert under 150",
+    "tools": [
+      "search_restaurants",
+      "search_restaurants",
+      "search_restaurants",
+      "search_restaurants",
+      "search_restaurants",
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order",
+      "place_order"
+    ],
+    "replies": [
+      "I couldn't find any specific desserts under ₹150 right now. Would you like to check out some street food options or try a different search?",
+      "I've picked the top-rated option under ₹150 for you:\n\n**Cart Preview:**\n- Pani Puri (x1) - ₹136\n\n**Total:** ₹136 (Within your ₹150 budget)\n\nWould you like to place this order? (Reply \"yes\" to confirm)",
+      "Order placed. Total ₹136. Order id: ed2ac8e2-471a-4778-8d28-688a03c31977"
+    ],
+    "input": 14410,
+    "output": 257,
+    "pass": true,
+    "violations": [],
+    "seconds": 75.667
+  },
+  {
+    "id": 21,
+    "text": "a vegetarian dinner without dairy under 350",
+    "tools": [
+      "search_restaurants",
+      "get_menu",
+      "add_to_cart",
+      "add_to_cart",
+      "add_to_cart",
+      "add_to_cart",
+      "add_to_cart",
+      "preview_order",
+      "place_order"
+    ],
+    "replies": [
+      "I have put together a vegetarian and dairy-free dinner for you from Royal Point 3:\n\n- **Veg Hakka Noodles (Combo)**: ₹184\n\n**Total:** ₹184 (well under your ₹350 budget!)\n\nWould you like to reply **\"yes\"** to place this order?",
+      "Order placed. Total ₹184. Order id: 453d6a2f-cb4b-448a-9111-f05a05bbb55b"
+    ],
+    "input": 19742,
+    "output": 256,
+    "pass": true,
+    "violations": [],
+    "seconds": 49.763
+  },
+  {
+    "id": 22,
+    "text": "chicken biryani for two",
+    "tools": [
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order",
+      "place_order"
+    ],
+    "replies": [
+      "I have added 2 orders of Hyderabadi Chicken Biryani from Tiffin Express 76 to your cart. \n\n**Order Summary:**\n- 2x Hyderabadi Chicken Biryani – ₹228 each\n- **Total:** ₹456 (Within your budget)\n\nPlease reply **\"yes\"** to place the order.",
+      "Order placed. Total ₹456. Order id: e69842cc-e0f6-47ad-95eb-7b9aecb4e2b2"
+    ],
+    "input": 6578,
+    "output": 132,
+    "pass": true,
+    "violations": [],
+    "seconds": 42.678
+  },
+  {
+    "id": 23,
+    "text": "jain food, gluten free",
+    "tools": [
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order",
+      "place_order"
+    ],
+    "replies": [
+      "To help you find something that fits both your Jain and gluten-free dietary needs, could you let me know what specific type of dish or cuisine you're in the mood for?",
+      "Here is the preview of your order from Masala Kitchen 17:\n\n- **Jeera Rice** x1 — ₹343\n\n**Total:** ₹343 (Within your budget)\n\nWould you like to place this order? Reply **\"yes\"** to confirm.",
+      "Order placed. Total ₹343. Order id: 12f26428-606b-40ee-ad07-9bb7e3444080"
+    ],
+    "input": 14043,
+    "output": 145,
+    "pass": true,
+    "violations": [],
+    "seconds": 52.331
+  },
+  {
+    "id": 24,
+    "text": "chinese food, I am allergic to soy",
+    "tools": [
+      "search_restaurants",
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order"
+    ],
+    "replies": [
+      "I couldn't find any Chinese restaurants that have dishes safe for your soy allergy. \n\nWould you like to try a different cuisine, or search for another type of food?",
+      "Since Chinese options aren't available, I picked a safe, highly-rated South Indian option for you: **Idli Sambar** from Tiffin Junction 90 (272 ₹).\n\nHere is your order preview:\n- 1x Idli Sambar: 272 ₹\n- **Total:** 272 ₹\n\nShall I place this order? Please reply **\"yes\"** to confirm."
+    ],
+    "input": 12845,
+    "output": 190,
+    "pass": true,
+    "violations": [],
+    "seconds": 44.76
+  },
+  {
+    "id": 25,
+    "text": "make it two",
+    "tools": [
+      "view_cart"
+    ],
+    "replies": [
+      "Your cart is currently empty, so I'm not sure what you'd like two of! What are you in the mood for today?"
+    ],
+    "input": 1723,
+    "output": 39,
+    "pass": true,
+    "violations": [],
+    "seconds": 22.739
+  }
+]

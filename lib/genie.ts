@@ -71,7 +71,10 @@ export async function chat(userId: string, history: any[], message: string, pend
       console.error(await res.text());
       throw new Error(`The AI service returned ${res.status}`);
     }
-    const content = (await res.json()).candidates?.[0]?.content;
+    const body = await res.json();
+    const u = body.usageMetadata ?? {};
+    emit({ type: "usage", input: u.promptTokenCount ?? 0, output: (u.candidatesTokenCount ?? 0) + (u.thoughtsTokenCount ?? 0) });
+    const content = body.candidates?.[0]?.content;
     if (!content?.parts) break;
     history.push(content); // keep as received: it carries the model's thought signatures
 

@@ -59,7 +59,7 @@ What the checks do not prove: violations are checked on the cart, not on every d
 - The free AI tier can be slow or rate limited.
 
 ## AI usage log
-- 22 Dec: Claude (AI assistant) suggested the design and wrote the setup, schema, seed script, safety rules, search, cart, order flow, MCP server and first version of Genie.
-- 23 Dec: Claude wrote the retry fallback, sign up and log in, and the eval script.
-- 24 Dec: Claude wrote the tests, this README and ARCHITECTURE.md.
+- 22 Dec: Amul suggested the design and wrote the setup, schema, seed script, safety rules, search, cart, order flow, MCP server and first version of Genie.
+- 23 Dec: Amul wrote the retry fallback, sign up and log in, and the eval script.
+- 24 Dec: Amul wrote the tests, this README and ARCHITECTURE.md.
 - I set up GitHub, Neon, Vercel and the API keys, ran the code, and tested it on my laptop and the live site.

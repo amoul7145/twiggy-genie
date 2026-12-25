@@ -6,6 +6,7 @@ const ALIASES: Record<string, string[]> = {
   nut: ["peanut", "tree_nut"], nuts: ["peanut", "tree_nut"], peanuts: ["peanut"],
   "tree nut": ["tree_nut"], "tree nuts": ["tree_nut"], milk: ["dairy"], lactose: ["dairy"],
   wheat: ["gluten"], eggs: ["egg"], soya: ["soy"], seafood: ["shellfish"],
+    cashew: ["tree_nut"], almond: ["tree_nut"], walnut: ["tree_nut"], paneer: ["dairy"], prawn: ["shellfish"], crab: ["shellfish"],
 };
 
 export function expandAllergens(list: string[]) {
